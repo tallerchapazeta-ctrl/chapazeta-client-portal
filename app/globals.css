@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { 
+    @apply bg-gray-50 text-chapa-dark font-sans antialiased; 
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-5 py-2.5 bg-chapa-blue text-white font-medium rounded-lg hover:bg-chapa-blue-light transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-chapa-blue focus:ring-offset-2 disabled:opacity-60 disabled:cursor-not-allowed;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-5 py-2.5 bg-white text-chapa-dark font-medium rounded-lg border border-gray-200 hover:bg-gray-50 transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-gray-300 disabled:opacity-60;
+  }
+  .btn-danger {
+    @apply inline-flex items-center justify-center px-5 py-2.5 bg-red-600 text-white font-medium rounded-lg hover:bg-red-700 transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-red-500;
+  }
+  .input-field {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-chapa-blue focus:border-transparent outline-none transition-all bg-white;
+  }
+  .card-portal {
+    @apply bg-white rounded-xl shadow-sm border border-gray-100 p-6;
+  }
+  .sidebar-link {
+    @apply flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium transition-all duration-200;
+  }
+  .sidebar-link-active {
+    @apply bg-chapa-blue text-white shadow-sm;
+  }
+  .sidebar-link-inactive {
+    @apply text-gray-600 hover:bg-gray-100 hover:text-chapa-dark;
+  }
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold;
+  }
+}
